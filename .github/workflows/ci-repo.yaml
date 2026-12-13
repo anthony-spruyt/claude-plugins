@@ -12,7 +12,7 @@ jobs:
       contents: "read"
     steps:
       - name: "Harden Runner"
-        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@a7601548ca9d67327915bd1be0474bd971baae33" # main
+        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@a20446412f3de733b9e62d26c4e561c21fdf8446" # main
         with:
           allowed-endpoints: >-
             api.github.com:443
